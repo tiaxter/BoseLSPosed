@@ -30,9 +30,9 @@
             android:name=".ui.DeviceActivity"
             android:exported="true"
             android:launchMode="singleTop">
+            <!-- Niente icona nel launcher: si apre dall'ingranaggio o dalle impostazioni del modulo in LSPosed. -->
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
                 <category android:name="de.robv.android.xposed.category.MODULE_SETTINGS" />
             </intent-filter>
         </activity>

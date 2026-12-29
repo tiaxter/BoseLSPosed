@@ -40,7 +40,7 @@ import kotlin.math.roundToInt
 
 const val EXTRA_MAC = "dev.tiaxter.bosepanel.MAC"
 
-/** Si apre dall'ingranaggio (con l'indirizzo) o dal launcher (con l'elenco delle cuffie). */
+/** Si apre dall'ingranaggio (con l'indirizzo) o da LSPosed (con l'elenco delle cuffie). */
 class DeviceActivity : ComponentActivity() {
 
     private val vm: DeviceViewModel by viewModels()
@@ -91,7 +91,7 @@ class DeviceActivity : ComponentActivity() {
         val requested = intent.getStringExtra(EXTRA_MAC)
         when {
             requested != null -> vm.open(requested)
-            // Dal launcher: se c'è un solo paio connesso si apre direttamente.
+            // Da LSPosed: se c'è un solo paio connesso si apre direttamente.
             vm.device.value == null ->
                 vm.pairedHeadphones().filter(BoseDevices::isConnected).singleOrNull()?.let { vm.open(it.address) }
         }

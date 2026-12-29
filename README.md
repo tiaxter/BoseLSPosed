@@ -27,9 +27,9 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 
 1. In LSPosed, enable **Bose Panel** with the scopes `com.oplus.wirelesssettings` and `com.android.settings`.
 2. Restart the phone, or force stop both apps.
-3. Open **Bose Panel** once and grant the "Nearby devices" permission.
+3. Tap the gear next to your headphones and grant the "Nearby devices" permission.
 
-The app also opens from the launcher, so you can try the headphones without going through the hook.
+The app has no launcher icon. You can also open it from the module's settings in LSPosed, without going through the hook.
 
 ## If the gear doesn't appear
 
