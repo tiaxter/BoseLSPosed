@@ -15,6 +15,11 @@ android {
         versionName = "0.1.0"
     }
 
+    buildTypes {
+        // Stessa chiave della versione di sviluppo: una si installa sopra l'altra.
+        release { signingConfig = signingConfigs.getByName("debug") }
+    }
+
     buildFeatures { compose = true }
 
     compileOptions {
