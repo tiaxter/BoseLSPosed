@@ -3,6 +3,21 @@
 LSPosed module that adds a gear next to the (i) in the ColorOS Bluetooth list.
 It only appears on connected Bose headphones and opens their settings.
 
+![The gear next to the Bose earbuds in the Bluetooth list](docs/bluetooth-list.png)
+
+| Modes and battery | Name and color | Equalizer | Controls |
+|---|---|---|---|
+| ![Battery, modes, immersive audio and multipoint](docs/panel.png) | ![Renaming the earbuds and choosing their color](docs/customize.png) | ![Equalizer with presets and three bands](docs/equalizer.png) | ![Shortcuts, auto pause, touch controls and voice prompts](docs/controls.png) |
+
+- **Sound:** noise cancellation, immersive audio, equalizer and self voice.
+- **Modes:** switch between them and choose the favorites to cycle through on the headphones.
+- **Multipoint:** see, connect and disconnect the other devices.
+- **Controls:** shortcuts, touch controls, auto pause and auto answer.
+- **Live updates:** changes made on the headphones appear right away.
+- **Languages:** 77, following the system language.
+
+What you see depends on what your headphones support.
+
 ## Build and install
 
 ```bash
