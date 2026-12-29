@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Персонализиране</string>
+    <string name="device_name">Име</string>
+    <string name="color_photo_hint">Променя снимката в приложението.</string>
+    <string name="connect">Свързване</string>
+    <string name="connecting">Свързва се…</string>
+    <string name="take_out_buds">Извадете слушалките от кутийката</string>
+    <string name="turn_on_headphones">Включете слушалките</string>
+    <string name="keep_close">Дръжте ги близо до телефона.</string>
+    <string name="connect_failed">Свързването не бе успешно</string>
+    <string name="connect_failed_hint">Проверете дали са заредени, наблизо и дали не са вече свързани с други две устройства.</string>
+    <string name="delete_from_phone">Изтриване от този телефон</string>
+    <string name="connected_devices">Свързани</string>
+    <string name="paired_devices">Вече сдвоени</string>
+</resources>

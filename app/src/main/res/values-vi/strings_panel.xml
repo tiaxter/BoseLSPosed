@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Tuỳ chỉnh</string>
+    <string name="device_name">Tên</string>
+    <string name="color_photo_hint">Thay đổi ảnh trong ứng dụng.</string>
+    <string name="connect">Kết nối</string>
+    <string name="connecting">Đang kết nối…</string>
+    <string name="take_out_buds">Lấy tai nghe ra khỏi hộp</string>
+    <string name="turn_on_headphones">Bật tai nghe</string>
+    <string name="keep_close">Để tai nghe gần điện thoại.</string>
+    <string name="connect_failed">Không kết nối được</string>
+    <string name="connect_failed_hint">Hãy kiểm tra để đảm bảo tai nghe đã sạc, ở gần và chưa kết nối với hai thiết bị khác.</string>
+    <string name="delete_from_phone">Xoá khỏi điện thoại này</string>
+    <string name="connected_devices">Đã kết nối</string>
+    <string name="paired_devices">Đã ghép nối</string>
+</resources>

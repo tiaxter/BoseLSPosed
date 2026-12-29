@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">አብጅ</string>
+    <string name="device_name">ስም</string>
+    <string name="color_photo_hint">በመተግበሪያው ውስጥ ያለውን ፎቶ ይቀይራል።</string>
+    <string name="connect">አገናኝ</string>
+    <string name="connecting">በማገናኘት ላይ…</string>
+    <string name="take_out_buds">የጆሮ ማዳመጫዎቹን ከመያዣው ያውጡ</string>
+    <string name="turn_on_headphones">የጆሮ ማዳመጫውን ያብሩ</string>
+    <string name="keep_close">ከስልኩ አጠገብ ያቆዩት።</string>
+    <string name="connect_failed">ማገናኘት አልተቻለም</string>
+    <string name="connect_failed_hint">መሙላቱን፣ በአቅራቢያ መሆኑን እና ከሌሎች ሁለት መሣሪያዎች ጋር አለመገናኘቱን ያረጋግጡ።</string>
+    <string name="delete_from_phone">ከዚህ ስልክ ሰርዝ</string>
+    <string name="connected_devices">የተገናኙ</string>
+    <string name="paired_devices">አስቀድመው የተጣመሩ</string>
+</resources>

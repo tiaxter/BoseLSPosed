@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">تخصيص</string>
+    <string name="device_name">الاسم</string>
+    <string name="color_photo_hint">يغيّر الصورة في التطبيق.</string>
+    <string name="connect">اتصال</string>
+    <string name="connecting">جارٍ الاتصال…</string>
+    <string name="take_out_buds">أخرِج السماعات من العلبة</string>
+    <string name="turn_on_headphones">شغّل السماعات</string>
+    <string name="keep_close">أبقِها قريبة من الهاتف.</string>
+    <string name="connect_failed">تعذّر الاتصال</string>
+    <string name="connect_failed_hint">تأكد من أنها مشحونة وقريبة وغير متصلة بجهازين آخرين.</string>
+    <string name="delete_from_phone">حذف من هذا الهاتف</string>
+    <string name="connected_devices">متصلة</string>
+    <string name="paired_devices">مقترنة سابقًا</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Prispôsobiť</string>
+    <string name="device_name">Názov</string>
+    <string name="color_photo_hint">Zmení fotku v aplikácii.</string>
+    <string name="connect">Pripojiť</string>
+    <string name="connecting">Pripája sa…</string>
+    <string name="take_out_buds">Vyberte slúchadlá z puzdra</string>
+    <string name="turn_on_headphones">Zapnite slúchadlá</string>
+    <string name="keep_close">Majte ich blízko telefónu.</string>
+    <string name="connect_failed">Nepodarilo sa pripojiť</string>
+    <string name="connect_failed_hint">Skontrolujte, či sú nabité, v dosahu a či už nie sú pripojené k dvom iným zariadeniam.</string>
+    <string name="delete_from_phone">Odstrániť z tohto telefónu</string>
+    <string name="connected_devices">Pripojené</string>
+    <string name="paired_devices">Už spárované</string>
+</resources>

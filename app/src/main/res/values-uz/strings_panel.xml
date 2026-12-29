@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Moslash</string>
+    <string name="device_name">Nomi</string>
+    <string name="color_photo_hint">Ilovadagi rasmni o‘zgartiradi.</string>
+    <string name="connect">Ulash</string>
+    <string name="connecting">Ulanmoqda…</string>
+    <string name="take_out_buds">Quloqchinlarni g‘ilofidan chiqaring</string>
+    <string name="turn_on_headphones">Quloqchinni yoqing</string>
+    <string name="keep_close">Telefonga yaqin tuting.</string>
+    <string name="connect_failed">Ulanmadi</string>
+    <string name="connect_failed_hint">Quvvatlangani, yaqin atrofda ekani va boshqa ikkita qurilmaga ulanmaganini tekshiring.</string>
+    <string name="delete_from_phone">Bu telefondan o‘chirish</string>
+    <string name="connected_devices">Ulangan</string>
+    <string name="paired_devices">Allaqachon juftlangan</string>
+</resources>

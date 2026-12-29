@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Προσαρμογή</string>
+    <string name="device_name">Όνομα</string>
+    <string name="color_photo_hint">Αλλάζει τη φωτογραφία στην εφαρμογή.</string>
+    <string name="connect">Σύνδεση</string>
+    <string name="connecting">Σύνδεση σε εξέλιξη…</string>
+    <string name="take_out_buds">Βγάλτε τα ακουστικά από τη θήκη</string>
+    <string name="turn_on_headphones">Ενεργοποιήστε τα ακουστικά</string>
+    <string name="keep_close">Κρατήστε τα κοντά στο τηλέφωνο.</string>
+    <string name="connect_failed">Η σύνδεση απέτυχε</string>
+    <string name="connect_failed_hint">Βεβαιωθείτε ότι είναι φορτισμένα, κοντά και ότι δεν είναι ήδη συνδεδεμένα με δύο άλλες συσκευές.</string>
+    <string name="delete_from_phone">Διαγραφή από αυτό το τηλέφωνο</string>
+    <string name="connected_devices">Συνδεδεμένες</string>
+    <string name="paired_devices">Ήδη συζευγμένες</string>
+</resources>

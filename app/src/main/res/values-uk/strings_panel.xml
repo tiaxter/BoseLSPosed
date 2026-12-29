@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Налаштувати</string>
+    <string name="device_name">Назва</string>
+    <string name="color_photo_hint">Змінює фото в додатку.</string>
+    <string name="connect">Підключити</string>
+    <string name="connecting">Підключення…</string>
+    <string name="take_out_buds">Дістаньте навушники з футляра</string>
+    <string name="turn_on_headphones">Увімкніть навушники</string>
+    <string name="keep_close">Тримайте їх поруч із телефоном.</string>
+    <string name="connect_failed">Не вдалося підключитися</string>
+    <string name="connect_failed_hint">Перевірте, чи вони заряджені, поруч і чи не підключені вже до двох інших пристроїв.</string>
+    <string name="delete_from_phone">Видалити з цього телефона</string>
+    <string name="connected_devices">Підключені</string>
+    <string name="paired_devices">Уже створено пару</string>
+</resources>

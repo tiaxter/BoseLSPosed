@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Tilpass</string>
+    <string name="device_name">Navn</string>
+    <string name="color_photo_hint">Endrer bildet i appen.</string>
+    <string name="connect">Koble til</string>
+    <string name="connecting">Kobler til…</string>
+    <string name="take_out_buds">Ta øreproppene ut av etuiet</string>
+    <string name="turn_on_headphones">Slå på hodetelefonene</string>
+    <string name="keep_close">Hold dem i nærheten av telefonen.</string>
+    <string name="connect_failed">Kunne ikke koble til</string>
+    <string name="connect_failed_hint">Sjekk at de er ladet, i nærheten og ikke allerede koblet til to andre enheter.</string>
+    <string name="delete_from_phone">Slett fra denne telefonen</string>
+    <string name="connected_devices">Tilkoblet</string>
+    <string name="paired_devices">Allerede sammenkoblet</string>
+</resources>

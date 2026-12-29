@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Sérsníða</string>
+    <string name="device_name">Heiti</string>
+    <string name="color_photo_hint">Breytir myndinni í forritinu.</string>
+    <string name="connect">Tengja</string>
+    <string name="connecting">Tengist…</string>
+    <string name="take_out_buds">Taktu heyrnartólin úr hulstrinu</string>
+    <string name="turn_on_headphones">Kveiktu á heyrnartólunum</string>
+    <string name="keep_close">Hafðu þau nálægt símanum.</string>
+    <string name="connect_failed">Ekki tókst að tengja</string>
+    <string name="connect_failed_hint">Gakktu úr skugga um að þau séu hlaðin, nálægt og ekki þegar tengd við tvö önnur tæki.</string>
+    <string name="delete_from_phone">Eyða úr þessum síma</string>
+    <string name="connected_devices">Tengd</string>
+    <string name="paired_devices">Þegar pöruð</string>
+</resources>

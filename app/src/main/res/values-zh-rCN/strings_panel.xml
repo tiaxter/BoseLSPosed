@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">自定义</string>
+    <string name="device_name">名称</string>
+    <string name="color_photo_hint">更改应用中显示的照片。</string>
+    <string name="connect">连接</string>
+    <string name="connecting">正在连接…</string>
+    <string name="take_out_buds">从充电盒中取出耳机</string>
+    <string name="turn_on_headphones">打开耳机电源</string>
+    <string name="keep_close">请将耳机放在手机附近。</string>
+    <string name="connect_failed">无法连接</string>
+    <string name="connect_failed_hint">请确认耳机有电、在附近，并且尚未连接到另外两台设备。</string>
+    <string name="delete_from_phone">从此手机中删除</string>
+    <string name="connected_devices">已连接</string>
+    <string name="paired_devices">已配对</string>
+</resources>

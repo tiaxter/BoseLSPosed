@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">맞춤설정</string>
+    <string name="device_name">이름</string>
+    <string name="color_photo_hint">앱에 표시되는 사진이 바뀝니다.</string>
+    <string name="connect">연결</string>
+    <string name="connecting">연결 중…</string>
+    <string name="take_out_buds">이어버드를 케이스에서 꺼내세요</string>
+    <string name="turn_on_headphones">헤드폰을 켜세요</string>
+    <string name="keep_close">휴대전화 가까이에 두세요.</string>
+    <string name="connect_failed">연결할 수 없음</string>
+    <string name="connect_failed_hint">충전되어 있고 가까이 있으며 이미 다른 기기 2대에 연결되어 있지 않은지 확인하세요.</string>
+    <string name="delete_from_phone">이 휴대전화에서 삭제</string>
+    <string name="connected_devices">연결됨</string>
+    <string name="paired_devices">이미 페어링됨</string>
+</resources>

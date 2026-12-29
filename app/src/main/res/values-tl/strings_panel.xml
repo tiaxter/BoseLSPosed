@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">I-customize</string>
+    <string name="device_name">Pangalan</string>
+    <string name="color_photo_hint">Binabago ang larawan sa app.</string>
+    <string name="connect">Ikonekta</string>
+    <string name="connecting">Kumokonekta…</string>
+    <string name="take_out_buds">Alisin ang mga earbud sa case</string>
+    <string name="turn_on_headphones">I-on ang headphones</string>
+    <string name="keep_close">Panatilihin itong malapit sa telepono.</string>
+    <string name="connect_failed">Hindi makakonekta</string>
+    <string name="connect_failed_hint">Tiyaking may charge ito, nasa malapit, at hindi pa nakakonekta sa dalawang iba pang device.</string>
+    <string name="delete_from_phone">I-delete sa teleponong ito</string>
+    <string name="connected_devices">Nakakonekta</string>
+    <string name="paired_devices">Naipares na</string>
+</resources>

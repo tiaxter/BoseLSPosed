@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">カスタマイズ</string>
+    <string name="device_name">名前</string>
+    <string name="color_photo_hint">アプリ内の写真が変わります。</string>
+    <string name="connect">接続</string>
+    <string name="connecting">接続中…</string>
+    <string name="take_out_buds">イヤホンをケースから取り出してください</string>
+    <string name="turn_on_headphones">ヘッドホンの電源を入れてください</string>
+    <string name="keep_close">スマートフォンの近くに置いてください。</string>
+    <string name="connect_failed">接続できませんでした</string>
+    <string name="connect_failed_hint">充電されていること、近くにあること、すでに他の2台のデバイスに接続されていないことを確認してください。</string>
+    <string name="delete_from_phone">このスマートフォンから削除</string>
+    <string name="connected_devices">接続済み</string>
+    <string name="paired_devices">ペア設定済み</string>
+</resources>

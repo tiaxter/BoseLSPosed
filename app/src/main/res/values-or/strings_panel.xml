@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">କଷ୍ଟମାଇଜ କରନ୍ତୁ</string>
+    <string name="device_name">ନାମ</string>
+    <string name="color_photo_hint">ଆପରେ ଥିବା ଫଟୋକୁ ବଦଳାଏ।</string>
+    <string name="connect">କନେକ୍ଟ କରନ୍ତୁ</string>
+    <string name="connecting">କନେକ୍ଟ କରାଯାଉଛି…</string>
+    <string name="take_out_buds">ଇୟରବଡଗୁଡ଼ିକୁ କେସରୁ ବାହାର କରନ୍ତୁ</string>
+    <string name="turn_on_headphones">ହେଡଫୋନ ଚାଲୁ କରନ୍ତୁ</string>
+    <string name="keep_close">ଏହାକୁ ଫୋନ ପାଖରେ ରଖନ୍ତୁ।</string>
+    <string name="connect_failed">କନେକ୍ଟ କରାଯାଇପାରିଲା ନାହିଁ</string>
+    <string name="connect_failed_hint">ଏହା ଚାର୍ଜ ହୋଇଛି, ପାଖରେ ଅଛି ଏବଂ ପୂର୍ବରୁ ଅନ୍ୟ ଦୁଇଟି ଡିଭାଇସ ସହ କନେକ୍ଟ ହୋଇନାହିଁ ବୋଲି ନିଶ୍ଚିତ କରନ୍ତୁ।</string>
+    <string name="delete_from_phone">ଏହି ଫୋନରୁ ଡିଲିଟ କରନ୍ତୁ</string>
+    <string name="connected_devices">କନେକ୍ଟ ହୋଇଛି</string>
+    <string name="paired_devices">ପୂର୍ବରୁ ପେୟାର ହୋଇଛି</string>
+</resources>

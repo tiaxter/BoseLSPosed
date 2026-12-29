@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Pasmaak</string>
+    <string name="device_name">Naam</string>
+    <string name="color_photo_hint">Verander die foto in die app.</string>
+    <string name="connect">Koppel</string>
+    <string name="connecting">Koppel tans…</string>
+    <string name="take_out_buds">Haal die oorfone uit die houer</string>
+    <string name="turn_on_headphones">Skakel die koptelefoon aan</string>
+    <string name="keep_close">Hou dit naby die foon.</string>
+    <string name="connect_failed">Kon nie koppel nie</string>
+    <string name="connect_failed_hint">Maak seker dit is gelaai, naby en nie reeds aan twee ander toestelle gekoppel nie.</string>
+    <string name="delete_from_phone">Vee van hierdie foon af uit</string>
+    <string name="connected_devices">Gekoppel</string>
+    <string name="paired_devices">Reeds saamgebind</string>
+</resources>

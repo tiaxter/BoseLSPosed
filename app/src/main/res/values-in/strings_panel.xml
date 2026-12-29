@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Sesuaikan</string>
+    <string name="device_name">Nama</string>
+    <string name="color_photo_hint">Mengubah foto di aplikasi.</string>
+    <string name="connect">Hubungkan</string>
+    <string name="connecting">Menghubungkan…</string>
+    <string name="take_out_buds">Keluarkan earbud dari casing</string>
+    <string name="turn_on_headphones">Nyalakan headphone</string>
+    <string name="keep_close">Dekatkan dengan ponsel.</string>
+    <string name="connect_failed">Tidak dapat terhubung</string>
+    <string name="connect_failed_hint">Pastikan dayanya terisi, berada di dekat ponsel, dan belum terhubung ke dua perangkat lain.</string>
+    <string name="delete_from_phone">Hapus dari ponsel ini</string>
+    <string name="connected_devices">Terhubung</string>
+    <string name="paired_devices">Sudah disambungkan</string>
+</resources>

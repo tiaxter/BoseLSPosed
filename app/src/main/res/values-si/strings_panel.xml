@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">අභිරුචිකරණය කරන්න</string>
+    <string name="device_name">නම</string>
+    <string name="color_photo_hint">යෙදුමේ ඡායාරූපය වෙනස් කරයි.</string>
+    <string name="connect">සම්බන්ධ කරන්න</string>
+    <string name="connecting">සම්බන්ධ වෙමින්…</string>
+    <string name="take_out_buds">ඉයර්බඩ් කේසයෙන් පිටතට ගන්න</string>
+    <string name="turn_on_headphones">හෙඩ්ෆෝනය ක්‍රියාත්මක කරන්න</string>
+    <string name="keep_close">එය දුරකථනයට ආසන්නව තබන්න.</string>
+    <string name="connect_failed">සම්බන්ධ විය නොහැකි විය</string>
+    <string name="connect_failed_hint">එය ආරෝපණය වී ඇති බවත්, ආසන්නයේ ඇති බවත්, දැනටමත් වෙනත් උපාංග දෙකකට සම්බන්ධ වී නොමැති බවත් තහවුරු කර ගන්න.</string>
+    <string name="delete_from_phone">මෙම දුරකථනයෙන් මකන්න</string>
+    <string name="connected_devices">සම්බන්ධිත</string>
+    <string name="paired_devices">දැනටමත් යුගල කර ඇත</string>
+</resources>

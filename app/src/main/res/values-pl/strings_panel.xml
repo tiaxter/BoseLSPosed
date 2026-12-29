@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Dostosuj</string>
+    <string name="device_name">Nazwa</string>
+    <string name="color_photo_hint">Zmienia zdjęcie w aplikacji.</string>
+    <string name="connect">Połącz</string>
+    <string name="connecting">Łączenie…</string>
+    <string name="take_out_buds">Wyjmij słuchawki z etui</string>
+    <string name="turn_on_headphones">Włącz słuchawki</string>
+    <string name="keep_close">Trzymaj je blisko telefonu.</string>
+    <string name="connect_failed">Nie udało się połączyć</string>
+    <string name="connect_failed_hint">Sprawdź, czy są naładowane, w pobliżu i czy nie są już połączone z dwoma innymi urządzeniami.</string>
+    <string name="delete_from_phone">Usuń z tego telefonu</string>
+    <string name="connected_devices">Połączone</string>
+    <string name="paired_devices">Już sparowane</string>
+</resources>

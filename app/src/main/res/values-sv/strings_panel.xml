@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Anpassa</string>
+    <string name="device_name">Namn</string>
+    <string name="color_photo_hint">Ändrar bilden i appen.</string>
+    <string name="connect">Anslut</string>
+    <string name="connecting">Ansluter…</string>
+    <string name="take_out_buds">Ta ut öronsnäckorna ur fodralet</string>
+    <string name="turn_on_headphones">Slå på hörlurarna</string>
+    <string name="keep_close">Håll dem nära telefonen.</string>
+    <string name="connect_failed">Det gick inte att ansluta</string>
+    <string name="connect_failed_hint">Kontrollera att de är laddade, i närheten och inte redan anslutna till två andra enheter.</string>
+    <string name="delete_from_phone">Radera från den här telefonen</string>
+    <string name="connected_devices">Anslutna</string>
+    <string name="paired_devices">Redan parkopplade</string>
+</resources>

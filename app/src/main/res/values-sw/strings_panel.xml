@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Weka mapendeleo</string>
+    <string name="device_name">Jina</string>
+    <string name="color_photo_hint">Hubadilisha picha kwenye programu.</string>
+    <string name="connect">Unganisha</string>
+    <string name="connecting">Inaunganisha…</string>
+    <string name="take_out_buds">Toa vifaa vya sauti kwenye kipochi</string>
+    <string name="turn_on_headphones">Washa vipokea sauti</string>
+    <string name="keep_close">Viweke karibu na simu.</string>
+    <string name="connect_failed">Imeshindwa kuunganisha</string>
+    <string name="connect_failed_hint">Hakikisha vina chaji, viko karibu na havijaunganishwa tayari na vifaa vingine viwili.</string>
+    <string name="delete_from_phone">Futa kwenye simu hii</string>
+    <string name="connected_devices">Vilivyounganishwa</string>
+    <string name="paired_devices">Vilivyooanishwa tayari</string>
+</resources>

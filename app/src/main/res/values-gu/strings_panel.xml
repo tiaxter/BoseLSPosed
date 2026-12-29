@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">કસ્ટમાઇઝ કરો</string>
+    <string name="device_name">નામ</string>
+    <string name="color_photo_hint">ઍપમાંનો ફોટો બદલે છે.</string>
+    <string name="connect">કનેક્ટ કરો</string>
+    <string name="connecting">કનેક્ટ કરી રહ્યાં છીએ…</string>
+    <string name="take_out_buds">ઇયરબડને કેસમાંથી બહાર કાઢો</string>
+    <string name="turn_on_headphones">હેડફોન ચાલુ કરો</string>
+    <string name="keep_close">તેને ફોનની નજીક રાખો.</string>
+    <string name="connect_failed">કનેક્ટ કરી શકાયું નથી</string>
+    <string name="connect_failed_hint">ખાતરી કરો કે તે ચાર્જ થયેલા છે, નજીકમાં છે અને પહેલેથી બીજા બે ડિવાઇસ સાથે કનેક્ટેડ નથી.</string>
+    <string name="delete_from_phone">આ ફોનમાંથી ડિલીટ કરો</string>
+    <string name="connected_devices">કનેક્ટેડ</string>
+    <string name="paired_devices">પહેલેથી જોડી કરેલા</string>
+</resources>

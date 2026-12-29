@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Fərdiləşdirin</string>
+    <string name="device_name">Ad</string>
+    <string name="color_photo_hint">Tətbiqdəki fotonu dəyişir.</string>
+    <string name="connect">Qoşun</string>
+    <string name="connecting">Qoşulur…</string>
+    <string name="take_out_buds">Qulaqcıqları qutudan çıxarın</string>
+    <string name="turn_on_headphones">Qulaqlığı yandırın</string>
+    <string name="keep_close">Telefona yaxın saxlayın.</string>
+    <string name="connect_failed">Qoşulmaq alınmadı</string>
+    <string name="connect_failed_hint">Şarjının olduğunu, yaxında olduğunu və artıq başqa iki cihaza qoşulmadığını yoxlayın.</string>
+    <string name="delete_from_phone">Bu telefondan silin</string>
+    <string name="connected_devices">Qoşulub</string>
+    <string name="paired_devices">Artıq birləşdirilib</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">ប្ដូរតាមបំណង</string>
+    <string name="device_name">ឈ្មោះ</string>
+    <string name="color_photo_hint">ប្ដូររូបថតនៅក្នុងកម្មវិធី។</string>
+    <string name="connect">ភ្ជាប់</string>
+    <string name="connecting">កំពុងភ្ជាប់…</string>
+    <string name="take_out_buds">យកកាសចេញពីប្រអប់</string>
+    <string name="turn_on_headphones">បើកកាស</string>
+    <string name="keep_close">ទុកវានៅជិតទូរសព្ទ។</string>
+    <string name="connect_failed">មិនអាចភ្ជាប់បានទេ</string>
+    <string name="connect_failed_hint">សូមប្រាកដថាវាមានថ្ម នៅជិត និងមិនបានភ្ជាប់ជាមួយឧបករណ៍ពីរផ្សេងទៀតរួចហើយ។</string>
+    <string name="delete_from_phone">លុបពីទូរសព្ទនេះ</string>
+    <string name="connected_devices">បានភ្ជាប់</string>
+    <string name="paired_devices">បានផ្គូផ្គងរួចហើយ</string>
+</resources>

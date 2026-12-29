@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Personalizo</string>
+    <string name="device_name">Emri</string>
+    <string name="color_photo_hint">Ndryshon foton në aplikacion.</string>
+    <string name="connect">Lidh</string>
+    <string name="connecting">Po lidhet…</string>
+    <string name="take_out_buds">Nxirri kufjet nga kutia</string>
+    <string name="turn_on_headphones">Ndizi kufjet</string>
+    <string name="keep_close">Mbaji pranë telefonit.</string>
+    <string name="connect_failed">Lidhja dështoi</string>
+    <string name="connect_failed_hint">Sigurohu që janë të karikuara, afër dhe jo të lidhura tashmë me dy pajisje të tjera.</string>
+    <string name="delete_from_phone">Fshi nga ky telefon</string>
+    <string name="connected_devices">Të lidhura</string>
+    <string name="paired_devices">Të çiftuara tashmë</string>
+</resources>

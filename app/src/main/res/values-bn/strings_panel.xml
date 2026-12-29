@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">কাস্টমাইজ করুন</string>
+    <string name="device_name">নাম</string>
+    <string name="color_photo_hint">অ্যাপে থাকা ফটো পরিবর্তন করে।</string>
+    <string name="connect">কানেক্ট করুন</string>
+    <string name="connecting">কানেক্ট করা হচ্ছে…</string>
+    <string name="take_out_buds">কেস থেকে ইয়ারবাড বের করুন</string>
+    <string name="turn_on_headphones">হেডফোন চালু করুন</string>
+    <string name="keep_close">ফোনের কাছে রাখুন।</string>
+    <string name="connect_failed">কানেক্ট করা যায়নি</string>
+    <string name="connect_failed_hint">এটি চার্জ করা আছে, কাছে আছে এবং ইতিমধ্যে অন্য দুটি ডিভাইসে কানেক্ট করা নেই তা দেখে নিন।</string>
+    <string name="delete_from_phone">এই ফোন থেকে মুছুন</string>
+    <string name="connected_devices">কানেক্ট করা আছে</string>
+    <string name="paired_devices">আগে থেকেই পেয়ার করা</string>
+</resources>

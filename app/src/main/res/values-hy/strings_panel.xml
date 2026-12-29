@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Անհատականացնել</string>
+    <string name="device_name">Անուն</string>
+    <string name="color_photo_hint">Փոխում է լուսանկարը հավելվածում։</string>
+    <string name="connect">Միացնել</string>
+    <string name="connecting">Միացում…</string>
+    <string name="take_out_buds">Հանեք ականջակալները պատյանից</string>
+    <string name="turn_on_headphones">Միացրեք ականջակալները</string>
+    <string name="keep_close">Պահեք դրանք հեռախոսի մոտ։</string>
+    <string name="connect_failed">Չհաջողվեց կապակցել</string>
+    <string name="connect_failed_hint">Համոզվեք, որ դրանք լիցքավորված են, մոտ են և արդեն կապակցված չեն երկու այլ սարքի։</string>
+    <string name="delete_from_phone">Ջնջել այս հեռախոսից</string>
+    <string name="connected_devices">Կապակցված</string>
+    <string name="paired_devices">Արդեն զուգակցված</string>
+</resources>

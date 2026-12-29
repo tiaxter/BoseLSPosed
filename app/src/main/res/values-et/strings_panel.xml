@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Kohanda</string>
+    <string name="device_name">Nimi</string>
+    <string name="color_photo_hint">Muudab rakenduses olevat fotot.</string>
+    <string name="connect">Ühenda</string>
+    <string name="connecting">Ühendamine…</string>
+    <string name="take_out_buds">Võtke kõrvaklapid karbist välja</string>
+    <string name="turn_on_headphones">Lülitage kõrvaklapid sisse</string>
+    <string name="keep_close">Hoidke neid telefoni lähedal.</string>
+    <string name="connect_failed">Ühendamine ebaõnnestus</string>
+    <string name="connect_failed_hint">Veenduge, et need oleksid laetud, läheduses ega oleks juba ühendatud kahe muu seadmega.</string>
+    <string name="delete_from_phone">Kustuta sellest telefonist</string>
+    <string name="connected_devices">Ühendatud</string>
+    <string name="paired_devices">Juba seotud</string>
+</resources>

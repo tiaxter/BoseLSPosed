@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">ปรับแต่ง</string>
+    <string name="device_name">ชื่อ</string>
+    <string name="color_photo_hint">เปลี่ยนรูปภาพในแอป</string>
+    <string name="connect">เชื่อมต่อ</string>
+    <string name="connecting">กำลังเชื่อมต่อ…</string>
+    <string name="take_out_buds">นำหูฟังออกจากเคส</string>
+    <string name="turn_on_headphones">เปิดหูฟัง</string>
+    <string name="keep_close">วางไว้ใกล้โทรศัพท์</string>
+    <string name="connect_failed">เชื่อมต่อไม่ได้</string>
+    <string name="connect_failed_hint">ตรวจสอบว่าหูฟังมีแบตเตอรี่ อยู่ใกล้ๆ และไม่ได้เชื่อมต่อกับอุปกรณ์อื่นอยู่แล้ว 2 เครื่อง</string>
+    <string name="delete_from_phone">ลบออกจากโทรศัพท์นี้</string>
+    <string name="connected_devices">เชื่อมต่อแล้ว</string>
+    <string name="paired_devices">จับคู่แล้ว</string>
+</resources>

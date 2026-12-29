@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Personalizează</string>
+    <string name="device_name">Nume</string>
+    <string name="color_photo_hint">Schimbă fotografia din aplicație.</string>
+    <string name="connect">Conectează</string>
+    <string name="connecting">Se conectează…</string>
+    <string name="take_out_buds">Scoate căștile din carcasă</string>
+    <string name="turn_on_headphones">Pornește căștile</string>
+    <string name="keep_close">Ține-le aproape de telefon.</string>
+    <string name="connect_failed">Nu s-a putut conecta</string>
+    <string name="connect_failed_hint">Verifică dacă sunt încărcate, în apropiere și dacă nu sunt deja conectate la alte două dispozitive.</string>
+    <string name="delete_from_phone">Șterge de pe acest telefon</string>
+    <string name="connected_devices">Conectate</string>
+    <string name="paired_devices">Deja asociate</string>
+</resources>

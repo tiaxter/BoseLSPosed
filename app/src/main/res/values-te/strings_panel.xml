@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">అనుకూలంగా మార్చండి</string>
+    <string name="device_name">పేరు</string>
+    <string name="color_photo_hint">యాప్‌లోని ఫోటోను మారుస్తుంది.</string>
+    <string name="connect">కనెక్ట్ చేయండి</string>
+    <string name="connecting">కనెక్ట్ అవుతోంది…</string>
+    <string name="take_out_buds">ఇయర్‌బడ్‌లను కేస్ నుండి బయటకు తీయండి</string>
+    <string name="turn_on_headphones">హెడ్‌ఫోన్‌ను ఆన్ చేయండి</string>
+    <string name="keep_close">దాన్ని ఫోన్‌కు దగ్గరగా ఉంచండి.</string>
+    <string name="connect_failed">కనెక్ట్ చేయడం సాధ్యపడలేదు</string>
+    <string name="connect_failed_hint">ఇది ఛార్జ్ అయ్యి ఉందని, దగ్గరలో ఉందని, ఇప్పటికే మరో రెండు పరికరాలకు కనెక్ట్ కాలేదని నిర్ధారించుకోండి.</string>
+    <string name="delete_from_phone">ఈ ఫోన్ నుండి తొలగించండి</string>
+    <string name="connected_devices">కనెక్ట్ అయినవి</string>
+    <string name="paired_devices">ఇప్పటికే పెయిర్ అయినవి</string>
+</resources>

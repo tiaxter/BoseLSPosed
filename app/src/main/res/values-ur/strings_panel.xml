@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">حسب ضرورت بنائیں</string>
+    <string name="device_name">نام</string>
+    <string name="color_photo_hint">ایپ میں موجود تصویر تبدیل کرتا ہے۔</string>
+    <string name="connect">منسلک کریں</string>
+    <string name="connecting">منسلک ہو رہا ہے…</string>
+    <string name="take_out_buds">ایئربڈز کو کیس سے باہر نکالیں</string>
+    <string name="turn_on_headphones">ہیڈ فون آن کریں</string>
+    <string name="keep_close">اسے فون کے قریب رکھیں۔</string>
+    <string name="connect_failed">منسلک نہیں ہو سکا</string>
+    <string name="connect_failed_hint">یقینی بنائیں کہ یہ چارج ہے، قریب ہے اور پہلے سے دو دیگر آلات سے منسلک نہیں ہے۔</string>
+    <string name="delete_from_phone">اس فون سے حذف کریں</string>
+    <string name="connected_devices">منسلک</string>
+    <string name="paired_devices">پہلے سے جوڑے گئے</string>
+</resources>

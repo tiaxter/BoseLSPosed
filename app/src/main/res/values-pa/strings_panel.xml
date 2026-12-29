@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">ਵਿਉਂਤਬੱਧ ਕਰੋ</string>
+    <string name="device_name">ਨਾਮ</string>
+    <string name="color_photo_hint">ਐਪ ਵਿਚਲੀ ਫ਼ੋਟੋ ਬਦਲਦਾ ਹੈ।</string>
+    <string name="connect">ਕਨੈਕਟ ਕਰੋ</string>
+    <string name="connecting">ਕਨੈਕਟ ਹੋ ਰਿਹਾ ਹੈ…</string>
+    <string name="take_out_buds">ਈਅਰਬਡ ਕੇਸ ਵਿੱਚੋਂ ਬਾਹਰ ਕੱਢੋ</string>
+    <string name="turn_on_headphones">ਹੈੱਡਫ਼ੋਨ ਚਾਲੂ ਕਰੋ</string>
+    <string name="keep_close">ਇਸਨੂੰ ਫ਼ੋਨ ਦੇ ਨੇੜੇ ਰੱਖੋ।</string>
+    <string name="connect_failed">ਕਨੈਕਟ ਨਹੀਂ ਹੋ ਸਕਿਆ</string>
+    <string name="connect_failed_hint">ਪੱਕਾ ਕਰੋ ਕਿ ਇਹ ਚਾਰਜ ਹੈ, ਨੇੜੇ ਹੈ ਅਤੇ ਪਹਿਲਾਂ ਹੀ ਦੋ ਹੋਰ ਡੀਵਾਈਸਾਂ ਨਾਲ ਕਨੈਕਟ ਨਹੀਂ ਹੈ।</string>
+    <string name="delete_from_phone">ਇਸ ਫ਼ੋਨ ਤੋਂ ਮਿਟਾਓ</string>
+    <string name="connected_devices">ਕਨੈਕਟ ਕੀਤੇ</string>
+    <string name="paired_devices">ਪਹਿਲਾਂ ਹੀ ਜੋੜਾਬੱਧ ਕੀਤੇ</string>
+</resources>

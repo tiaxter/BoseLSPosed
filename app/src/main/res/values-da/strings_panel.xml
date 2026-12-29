@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Tilpas</string>
+    <string name="device_name">Navn</string>
+    <string name="color_photo_hint">Ændrer billedet i appen.</string>
+    <string name="connect">Tilslut</string>
+    <string name="connecting">Tilslutter…</string>
+    <string name="take_out_buds">Tag ørepropperne ud af etuiet</string>
+    <string name="turn_on_headphones">Tænd hovedtelefonerne</string>
+    <string name="keep_close">Hold dem tæt på telefonen.</string>
+    <string name="connect_failed">Kunne ikke oprette forbindelse</string>
+    <string name="connect_failed_hint">Tjek, at de er opladet, i nærheden og ikke allerede tilsluttet to andre enheder.</string>
+    <string name="delete_from_phone">Slet fra denne telefon</string>
+    <string name="connected_devices">Tilsluttet</string>
+    <string name="paired_devices">Allerede parret</string>
+</resources>

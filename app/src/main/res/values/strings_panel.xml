@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Customize</string>
+    <string name="device_name">Name</string>
+    <string name="color_photo_hint">Changes the photo in the app.</string>
+    <string name="connect">Connect</string>
+    <string name="connecting">Connecting…</string>
+    <string name="take_out_buds">Take the earbuds out of the case</string>
+    <string name="turn_on_headphones">Turn on the headphones</string>
+    <string name="keep_close">Keep them close to the phone.</string>
+    <string name="connect_failed">Couldn’t connect</string>
+    <string name="connect_failed_hint">Make sure they’re charged, nearby and not already connected to two other devices.</string>
+    <string name="delete_from_phone">Delete from this phone</string>
+    <string name="connected_devices">Connected</string>
+    <string name="paired_devices">Already paired</string>
+</resources>

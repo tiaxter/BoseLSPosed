@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Tinkinti</string>
+    <string name="device_name">Pavadinimas</string>
+    <string name="color_photo_hint">Pakeičia nuotrauką programoje.</string>
+    <string name="connect">Prijungti</string>
+    <string name="connecting">Prijungiama…</string>
+    <string name="take_out_buds">Išimkite ausines iš dėklo</string>
+    <string name="turn_on_headphones">Įjunkite ausines</string>
+    <string name="keep_close">Laikykite jas netoli telefono.</string>
+    <string name="connect_failed">Nepavyko prijungti</string>
+    <string name="connect_failed_hint">Įsitikinkite, kad jos įkrautos, netoliese ir dar neprijungtos prie dviejų kitų įrenginių.</string>
+    <string name="delete_from_phone">Ištrinti iš šio telefono</string>
+    <string name="connected_devices">Prijungti</string>
+    <string name="paired_devices">Jau susieti</string>
+</resources>

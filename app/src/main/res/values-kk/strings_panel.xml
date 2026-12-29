@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Бейімдеу</string>
+    <string name="device_name">Атауы</string>
+    <string name="color_photo_hint">Қолданбадағы фотосуретті өзгертеді.</string>
+    <string name="connect">Қосу</string>
+    <string name="connecting">Қосылып жатыр…</string>
+    <string name="take_out_buds">Құлақаспаптарды қорабынан шығарыңыз</string>
+    <string name="turn_on_headphones">Құлақаспапты қосыңыз</string>
+    <string name="keep_close">Телефонға жақын ұстаңыз.</string>
+    <string name="connect_failed">Қосылмады</string>
+    <string name="connect_failed_hint">Зарядталғанын, жақын жерде екенін және басқа екі құрылғыға қосылып тұрмағанын тексеріңіз.</string>
+    <string name="delete_from_phone">Осы телефоннан жою</string>
+    <string name="connected_devices">Қосылған</string>
+    <string name="paired_devices">Бұрыннан жұпталған</string>
+</resources>

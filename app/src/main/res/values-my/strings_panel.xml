@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">စိတ်ကြိုက်လုပ်ရန်</string>
+    <string name="device_name">အမည်</string>
+    <string name="color_photo_hint">အက်ပ်ရှိ ဓာတ်ပုံကို ပြောင်းပေးသည်။</string>
+    <string name="connect">ချိတ်ဆက်ရန်</string>
+    <string name="connecting">ချိတ်ဆက်နေသည်…</string>
+    <string name="take_out_buds">နားကြပ်များကို အိမ်ထဲမှ ထုတ်ပါ</string>
+    <string name="turn_on_headphones">နားကြပ်ကို ဖွင့်ပါ</string>
+    <string name="keep_close">ဖုန်းအနီးတွင် ထားပါ။</string>
+    <string name="connect_failed">ချိတ်ဆက်၍မရပါ</string>
+    <string name="connect_failed_hint">အားသွင်းထားကြောင်း၊ အနီးတွင်ရှိကြောင်းနှင့် အခြားစက်နှစ်ခုသို့ ချိတ်ဆက်မထားကြောင်း စစ်ဆေးပါ။</string>
+    <string name="delete_from_phone">ဤဖုန်းမှ ဖျက်ရန်</string>
+    <string name="connected_devices">ချိတ်ဆက်ထားသည်</string>
+    <string name="paired_devices">တွဲချိတ်ပြီးသား</string>
+</resources>

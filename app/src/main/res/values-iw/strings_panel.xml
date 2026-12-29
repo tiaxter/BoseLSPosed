@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">התאמה אישית</string>
+    <string name="device_name">שם</string>
+    <string name="color_photo_hint">משנה את התמונה באפליקציה.</string>
+    <string name="connect">התחברות</string>
+    <string name="connecting">מתבצעת התחברות…</string>
+    <string name="take_out_buds">מוציאים את האוזניות מהנרתיק</string>
+    <string name="turn_on_headphones">מפעילים את האוזניות</string>
+    <string name="keep_close">כדאי להחזיק אותן קרוב לטלפון.</string>
+    <string name="connect_failed">לא ניתן היה להתחבר</string>
+    <string name="connect_failed_hint">כדאי לוודא שהן טעונות, קרובות ולא מחוברות כבר לשני מכשירים אחרים.</string>
+    <string name="delete_from_phone">מחיקה מהטלפון הזה</string>
+    <string name="connected_devices">מחוברים</string>
+    <string name="paired_devices">כבר מותאמים</string>
+</resources>

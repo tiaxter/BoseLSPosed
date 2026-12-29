@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">سفارشی‌سازی</string>
+    <string name="device_name">نام</string>
+    <string name="color_photo_hint">عکس داخل برنامه را تغییر می‌دهد.</string>
+    <string name="connect">اتصال</string>
+    <string name="connecting">درحال اتصال…</string>
+    <string name="take_out_buds">گوشی‌ها را از محفظه بیرون بیاورید</string>
+    <string name="turn_on_headphones">هدفون را روشن کنید</string>
+    <string name="keep_close">آن را نزدیک تلفن نگه دارید.</string>
+    <string name="connect_failed">اتصال برقرار نشد</string>
+    <string name="connect_failed_hint">مطمئن شوید شارژ دارد، نزدیک است و ازقبل به دو دستگاه دیگر متصل نیست.</string>
+    <string name="delete_from_phone">حذف از این تلفن</string>
+    <string name="connected_devices">متصل</string>
+    <string name="paired_devices">ازقبل مرتبط‌شده</string>
+</resources>

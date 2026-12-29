@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Personalizar</string>
+    <string name="device_name">Nome</string>
+    <string name="color_photo_hint">Cambia a foto na aplicación.</string>
+    <string name="connect">Conectar</string>
+    <string name="connecting">Conectando…</string>
+    <string name="take_out_buds">Saca os auriculares do estoxo</string>
+    <string name="turn_on_headphones">Acende os auriculares</string>
+    <string name="keep_close">Mantenos preto do teléfono.</string>
+    <string name="connect_failed">Non se puideron conectar</string>
+    <string name="connect_failed_hint">Comproba que estean cargados, preto e que non estean xa conectados a outros dous dispositivos.</string>
+    <string name="delete_from_phone">Eliminar deste teléfono</string>
+    <string name="connected_devices">Conectados</string>
+    <string name="paired_devices">Xa vinculados</string>
+</resources>

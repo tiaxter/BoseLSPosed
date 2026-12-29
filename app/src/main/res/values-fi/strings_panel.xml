@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Muokkaa</string>
+    <string name="device_name">Nimi</string>
+    <string name="color_photo_hint">Vaihtaa sovelluksessa näkyvän kuvan.</string>
+    <string name="connect">Yhdistä</string>
+    <string name="connecting">Yhdistetään…</string>
+    <string name="take_out_buds">Ota nappikuulokkeet kotelosta</string>
+    <string name="turn_on_headphones">Laita kuulokkeet päälle</string>
+    <string name="keep_close">Pidä ne lähellä puhelinta.</string>
+    <string name="connect_failed">Yhdistäminen epäonnistui</string>
+    <string name="connect_failed_hint">Varmista, että niissä on virtaa, ne ovat lähellä eikä niitä ole jo yhdistetty kahteen muuhun laitteeseen.</string>
+    <string name="delete_from_phone">Poista tästä puhelimesta</string>
+    <string name="connected_devices">Yhdistetyt</string>
+    <string name="paired_devices">Laiteparit</string>
+</resources>

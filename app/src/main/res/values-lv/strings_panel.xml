@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Pielāgot</string>
+    <string name="device_name">Nosaukums</string>
+    <string name="color_photo_hint">Maina fotoattēlu lietotnē.</string>
+    <string name="connect">Savienot</string>
+    <string name="connecting">Notiek savienošana…</string>
+    <string name="take_out_buds">Izņemiet austiņas no futrāļa</string>
+    <string name="turn_on_headphones">Ieslēdziet austiņas</string>
+    <string name="keep_close">Turiet tās tālruņa tuvumā.</string>
+    <string name="connect_failed">Neizdevās izveidot savienojumu</string>
+    <string name="connect_failed_hint">Pārliecinieties, ka tās ir uzlādētas, atrodas tuvumā un jau nav savienotas ar divām citām ierīcēm.</string>
+    <string name="delete_from_phone">Dzēst no šī tālruņa</string>
+    <string name="connected_devices">Savienotās</string>
+    <string name="paired_devices">Jau savienotas pārī</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">自訂</string>
+    <string name="device_name">名稱</string>
+    <string name="color_photo_hint">變更應用程式中顯示的相片。</string>
+    <string name="connect">連線</string>
+    <string name="connecting">連線中…</string>
+    <string name="take_out_buds">從充電盒中取出耳機</string>
+    <string name="turn_on_headphones">開啟耳機電源</string>
+    <string name="keep_close">請將耳機放在手機附近。</string>
+    <string name="connect_failed">無法連線</string>
+    <string name="connect_failed_hint">請確認耳機有電、在附近，而且尚未連線到另外兩部裝置。</string>
+    <string name="delete_from_phone">從這支手機中刪除</string>
+    <string name="connected_devices">已連線</string>
+    <string name="paired_devices">已配對</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">कस्टमाइज गर्नुहोस्</string>
+    <string name="device_name">नाम</string>
+    <string name="color_photo_hint">एपमा भएको फोटो बदल्छ।</string>
+    <string name="connect">कनेक्ट गर्नुहोस्</string>
+    <string name="connecting">कनेक्ट गरिँदै छ…</string>
+    <string name="take_out_buds">इयरबड केसबाट बाहिर निकाल्नुहोस्</string>
+    <string name="turn_on_headphones">हेडफोन अन गर्नुहोस्</string>
+    <string name="keep_close">यसलाई फोन नजिकै राख्नुहोस्।</string>
+    <string name="connect_failed">कनेक्ट गर्न सकिएन</string>
+    <string name="connect_failed_hint">यो चार्ज भएको छ, नजिकै छ र पहिले नै अन्य दुई डिभाइसमा कनेक्ट गरिएको छैन भन्ने पक्का गर्नुहोस्।</string>
+    <string name="delete_from_phone">यो फोनबाट मेटाउनुहोस्</string>
+    <string name="connected_devices">कनेक्ट गरिएका</string>
+    <string name="paired_devices">पहिले नै कनेक्ट गरिएका जोडी</string>
+</resources>

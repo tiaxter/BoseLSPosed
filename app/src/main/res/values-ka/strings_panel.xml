@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">მორგება</string>
+    <string name="device_name">სახელი</string>
+    <string name="color_photo_hint">ცვლის ფოტოს აპში.</string>
+    <string name="connect">დაკავშირება</string>
+    <string name="connecting">უკავშირდება…</string>
+    <string name="take_out_buds">ამოიღეთ ყურსასმენები ქეისიდან</string>
+    <string name="turn_on_headphones">ჩართეთ ყურსასმენი</string>
+    <string name="keep_close">გქონდეთ ტელეფონთან ახლოს.</string>
+    <string name="connect_failed">დაკავშირება ვერ მოხერხდა</string>
+    <string name="connect_failed_hint">შეამოწმეთ, რომ დამუხტულია, ახლოსაა და უკვე არ არის დაკავშირებული ორ სხვა მოწყობილობასთან.</string>
+    <string name="delete_from_phone">ამ ტელეფონიდან წაშლა</string>
+    <string name="connected_devices">დაკავშირებული</string>
+    <string name="paired_devices">უკვე დაწყვილებული</string>
+</resources>

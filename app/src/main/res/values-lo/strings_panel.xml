@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">ປັບແຕ່ງ</string>
+    <string name="device_name">ຊື່</string>
+    <string name="color_photo_hint">ປ່ຽນຮູບໃນແອັບ.</string>
+    <string name="connect">ເຊື່ອມຕໍ່</string>
+    <string name="connecting">ກຳລັງເຊື່ອມຕໍ່…</string>
+    <string name="take_out_buds">ເອົາຫູຟັງອອກຈາກກ່ອງ</string>
+    <string name="turn_on_headphones">ເປີດຫູຟັງ</string>
+    <string name="keep_close">ວາງໄວ້ໃກ້ໂທລະສັບ.</string>
+    <string name="connect_failed">ເຊື່ອມຕໍ່ບໍ່ໄດ້</string>
+    <string name="connect_failed_hint">ກວດໃຫ້ແນ່ໃຈວ່າມັນມີແບັດເຕີຣີ, ຢູ່ໃກ້ໆ ແລະ ບໍ່ໄດ້ເຊື່ອມຕໍ່ກັບອີກສອງອຸປະກອນແລ້ວ.</string>
+    <string name="delete_from_phone">ລຶບອອກຈາກໂທລະສັບນີ້</string>
+    <string name="connected_devices">ເຊື່ອມຕໍ່ແລ້ວ</string>
+    <string name="paired_devices">ຈັບຄູ່ແລ້ວ</string>
+</resources>

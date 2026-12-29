@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">தனிப்பயனாக்கு</string>
+    <string name="device_name">பெயர்</string>
+    <string name="color_photo_hint">ஆப்ஸில் உள்ள படத்தை மாற்றும்.</string>
+    <string name="connect">இணை</string>
+    <string name="connecting">இணைக்கிறது…</string>
+    <string name="take_out_buds">இயர்பட்களைக் கேஸிலிருந்து வெளியே எடுக்கவும்</string>
+    <string name="turn_on_headphones">ஹெட்ஃபோனை இயக்கவும்</string>
+    <string name="keep_close">மொபைலுக்கு அருகில் வைத்திருக்கவும்.</string>
+    <string name="connect_failed">இணைக்க முடியவில்லை</string>
+    <string name="connect_failed_hint">இது சார்ஜ் ஆகியுள்ளதையும், அருகில் இருப்பதையும், ஏற்கனவே வேறு இரண்டு சாதனங்களுடன் இணைக்கப்படவில்லை என்பதையும் உறுதிசெய்யவும்.</string>
+    <string name="delete_from_phone">இந்த மொபைலில் இருந்து நீக்கு</string>
+    <string name="connected_devices">இணைக்கப்பட்டவை</string>
+    <string name="paired_devices">ஏற்கனவே இணைசேர்க்கப்பட்டவை</string>
+</resources>

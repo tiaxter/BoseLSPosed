@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">কাষ্টমাইজ কৰক</string>
+    <string name="device_name">নাম</string>
+    <string name="color_photo_hint">এপ্‌টোত থকা ফটোখন সলনি কৰে।</string>
+    <string name="connect">সংযোগ কৰক</string>
+    <string name="connecting">সংযোগ কৰি থকা হৈছে…</string>
+    <string name="take_out_buds">ইয়েৰবাডবোৰ কেছৰ পৰা উলিয়াওক</string>
+    <string name="turn_on_headphones">হেডফ’ন অন কৰক</string>
+    <string name="keep_close">ইয়াক ফ’নৰ ওচৰত ৰাখক।</string>
+    <string name="connect_failed">সংযোগ কৰিব পৰা নগ’ল</string>
+    <string name="connect_failed_hint">ই চাৰ্জ হৈ আছে, ওচৰতে আছে আৰু ইতিমধ্যে আন দুটা ডিভাইচৰ সৈতে সংযুক্ত নহয় বুলি নিশ্চিত কৰক।</string>
+    <string name="delete_from_phone">এই ফ’নৰ পৰা মচক</string>
+    <string name="connected_devices">সংযুক্ত</string>
+    <string name="paired_devices">ইতিমধ্যে পেয়াৰ কৰা</string>
+</resources>

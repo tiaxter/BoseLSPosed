@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Testreszabás</string>
+    <string name="device_name">Név</string>
+    <string name="color_photo_hint">Az alkalmazásban látható fotót módosítja.</string>
+    <string name="connect">Csatlakoztatás</string>
+    <string name="connecting">Csatlakoztatás…</string>
+    <string name="take_out_buds">Vedd ki a fülhallgatókat a tokból</string>
+    <string name="turn_on_headphones">Kapcsold be a fejhallgatót</string>
+    <string name="keep_close">Tartsd a telefon közelében.</string>
+    <string name="connect_failed">Nem sikerült csatlakoztatni</string>
+    <string name="connect_failed_hint">Ellenőrizd, hogy fel van-e töltve, a közelben van-e, és nem csatlakozik-e már két másik eszközhöz.</string>
+    <string name="delete_from_phone">Törlés erről a telefonról</string>
+    <string name="connected_devices">Csatlakoztatva</string>
+    <string name="paired_devices">Már párosítva</string>
+</resources>

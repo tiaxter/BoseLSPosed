@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Personalitza</string>
+    <string name="device_name">Nom</string>
+    <string name="color_photo_hint">Canvia la foto de l’app.</string>
+    <string name="connect">Connecta</string>
+    <string name="connecting">S’està connectant…</string>
+    <string name="take_out_buds">Treu els auriculars de l’estoig</string>
+    <string name="turn_on_headphones">Encén els auriculars</string>
+    <string name="keep_close">Mantén-los a prop del telèfon.</string>
+    <string name="connect_failed">No s’ha pogut connectar</string>
+    <string name="connect_failed_hint">Comprova que estiguin carregats, a prop i que no estiguin ja connectats a dos dispositius més.</string>
+    <string name="delete_from_phone">Elimina d’aquest telèfon</string>
+    <string name="connected_devices">Connectats</string>
+    <string name="paired_devices">Ja vinculats</string>
+</resources>

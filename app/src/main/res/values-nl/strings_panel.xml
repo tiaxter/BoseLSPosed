@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Aanpassen</string>
+    <string name="device_name">Naam</string>
+    <string name="color_photo_hint">Verandert de foto in de app.</string>
+    <string name="connect">Verbinden</string>
+    <string name="connecting">Verbinden…</string>
+    <string name="take_out_buds">Haal de oordopjes uit het doosje</string>
+    <string name="turn_on_headphones">Zet de koptelefoon aan</string>
+    <string name="keep_close">Houd hem in de buurt van de telefoon.</string>
+    <string name="connect_failed">Kan geen verbinding maken</string>
+    <string name="connect_failed_hint">Controleer of hij is opgeladen, in de buurt is en niet al met twee andere apparaten is verbonden.</string>
+    <string name="delete_from_phone">Verwijderen van deze telefoon</string>
+    <string name="connected_devices">Verbonden</string>
+    <string name="paired_devices">Al gekoppeld</string>
+</resources>

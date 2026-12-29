@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize">Приспособи</string>
+    <string name="device_name">Име</string>
+    <string name="color_photo_hint">Ја менува фотографијата во апликацијата.</string>
+    <string name="connect">Поврзи</string>
+    <string name="connecting">Се поврзува…</string>
+    <string name="take_out_buds">Извадете ги слушалките од кутијата</string>
+    <string name="turn_on_headphones">Вклучете ги слушалките</string>
+    <string name="keep_close">Држете ги блиску до телефонот.</string>
+    <string name="connect_failed">Не можеше да се поврзе</string>
+    <string name="connect_failed_hint">Проверете дали се наполнети, во близина и дали не се веќе поврзани со два други уреди.</string>
+    <string name="delete_from_phone">Избриши од овој телефон</string>
+    <string name="connected_devices">Поврзани</string>
+    <string name="paired_devices">Веќе спарени</string>
+</resources>
